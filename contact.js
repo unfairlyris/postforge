@@ -1,0 +1,1 @@
+(()=>{const email=window.POSTFORGE_CONTACT_EMAIL;const p=document.getElementById('contact-address');if(typeof email==='string'&&/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)){const a=document.createElement('a');a.href='mailto:'+email;a.textContent=email;p.replaceChildren('Email: ',a);}})();
